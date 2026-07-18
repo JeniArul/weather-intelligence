@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "An intelligent weather dashboard featuring precise forecast data and tailored AI-powered travel, clothing, and activity planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
